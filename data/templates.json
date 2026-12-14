@@ -1,0 +1,360 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    }
+  },
+  "categories": {
+    "HealthcarePharmaceuticals": {
+      "sections": {
+        "Hero": {
+          "variants": {
+            "HealthcarePharmaceuticalsHero2": {
+              "badge": "Healthcare & Pharmaceuticals",
+              "headlineTop": "Innovative",
+              "headlineAccent": "Healthcare",
+              "headlineBottom": "Solutions",
+              "subtitle": "High-quality medicines and trusted healthcare for a healthier tomorrow.",
+              "features": [
+                {
+                  "icon": "medicine",
+                  "label": "Quality Medicines"
+                },
+                {
+                  "icon": "research",
+                  "label": "Research & Innovation"
+                },
+                {
+                  "icon": "safety",
+                  "label": "Safety Assured"
+                }
+              ],
+              "image": "/healthcare/hero-doctor-hp2.webp",
+              "imageAlt": "Smiling healthcare doctor in white coat with stethoscope",
+              "form": {
+                "titleMain": "Enquiry",
+                "titleAccent": "Now",
+                "namePlaceholder": "Your Name",
+                "emailPlaceholder": "Your Email",
+                "phonePlaceholder": "Phone Number",
+                "servicePlaceholder": "Enquiry For",
+                "serviceOptions": [
+                  "Pharmaceutical Manufacturing",
+                  "Research & Development",
+                  "Quality Assurance",
+                  "Contract Manufacturing",
+                  "Healthcare Solutions",
+                  "Global Supply"
+                ],
+                "messagePlaceholder": "Your Message",
+                "submitLabel": "Send Enquiry",
+                "successMessage": "Thank you! Our healthcare team has received your enquiry and will respond shortly.",
+                "errorMessage": "Please fill in your name, email, and phone number to send an enquiry."
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "HealthcarePharmaceuticalsAboutUs2": {
+              "eyebrow": "ABOUT US",
+              "titleLine1": "Dedicated to Better Health",
+              "titleLine2Dark": "Through",
+              "titleLine2Accent": "Trusted Pharmaceuticals",
+              "description": "We are a research-driven healthcare and pharmaceutical company committed to developing high-quality, safe and effective medicines that improve lives and support healthier communities worldwide.",
+              "mainImage": "/healthcare/about-researcher-hp2.webp",
+              "mainImageAlt": "Pharmaceutical scientist conducting laboratory research",
+              "insetImage": "/healthcare/about-vials-hp2.webp",
+              "insetImageAlt": "Amber glass pharmaceutical vials on sterile line",
+              "highlights": [
+                {
+                  "icon": "research",
+                  "label": "Research Driven"
+                },
+                {
+                  "icon": "quality",
+                  "label": "Quality Assured"
+                },
+                {
+                  "icon": "patient",
+                  "label": "Patient Focused"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "HealthcarePharmaceuticalsServices2": {
+              "eyebrow": "OUR SERVICES",
+              "titleDark": "Comprehensive",
+              "titleAccent": "Healthcare Solutions",
+              "subtitle": "From development to delivery, we offer end-to-end pharmaceutical and healthcare services focused on quality, safety, and better patient outcomes.",
+              "items": [
+                {
+                  "icon": "manufacturing",
+                  "title": "Pharmaceutical Manufacturing",
+                  "description": "High-quality, GMP-compliant production of formulations.",
+                  "image": "/healthcare/service-manufacturing-hp2.webp",
+                  "alt": "Sterile pharmaceutical manufacturing facility"
+                },
+                {
+                  "icon": "research",
+                  "title": "Research & Development",
+                  "description": "Innovative formulations for future healthcare needs.",
+                  "image": "/healthcare/service-rd-hp2.webp",
+                  "alt": "Scientist in pharmaceutical research and development lab"
+                },
+                {
+                  "icon": "quality",
+                  "title": "Quality Assurance",
+                  "description": "Strict testing, compliance, and safety at every stage.",
+                  "image": "/healthcare/service-qa-hp2.webp",
+                  "alt": "Quality assurance inspection of glass vials"
+                },
+                {
+                  "icon": "contract",
+                  "title": "Contract Manufacturing",
+                  "description": "Reliable third-party production with scalable capacity.",
+                  "image": "/healthcare/service-contract-hp2.webp",
+                  "alt": "Stainless steel pharmaceutical contract manufacturing tanks"
+                },
+                {
+                  "icon": "healthcare",
+                  "title": "Healthcare Solutions",
+                  "description": "Complete therapeutic products for modern care.",
+                  "image": "/healthcare/service-healthcare-hp2.webp",
+                  "alt": "Pharmaceutical capsules and clinical healthcare products"
+                },
+                {
+                  "icon": "product",
+                  "title": "Product Development",
+                  "description": "End-to-end development from concept to market.",
+                  "image": "/healthcare/service-product-hp2.webp",
+                  "alt": "White pharmaceutical product bottles"
+                },
+                {
+                  "icon": "regulatory",
+                  "title": "Regulatory Support",
+                  "description": "Expert guidance for approvals and global compliance.",
+                  "image": "/healthcare/service-regulatory-hp2.webp",
+                  "alt": "Regulatory documentation clipboard and stethoscope"
+                },
+                {
+                  "icon": "supply",
+                  "title": "Global Supply",
+                  "description": "Safe, timely distribution across global markets.",
+                  "image": "/healthcare/service-supply-hp2.webp",
+                  "alt": "Medical logistics and global supply packaging"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "HealthcarePharmaceuticalsWhyChooseUs2": {
+              "badge": "Why Choose Us",
+              "titleLine1": "Your Trusted Partner in",
+              "titleLine2Dark": "Better",
+              "titleLine2Accent": "Healthcare",
+              "teamImage": "/healthcare/why-team-hp2.webp",
+              "teamImageAlt": "Doctors collaborating with digital tablet in modern facility",
+              "productionImage": "/healthcare/why-production-hp2.webp",
+              "productionImageAlt": "Automated sterile vial filling line",
+              "featureTitle": "Uncompromising Quality & Safety",
+              "featureDescription": "We follow strict global quality standards and regulatory compliance to deliver safe, reliable, and effective healthcare products.",
+              "videoImage": "/healthcare/why-vial-hand-hp2.webp",
+              "videoImageAlt": "Gloved hand holding sterile glass medicine vial",
+              "videoUrl": "https://www.youtube.com/embed/3bvXIyaQU_Q?autoplay=1&rel=0",
+              "videoModalTitle": "Inside Our Sterile Quality Assurance Facility",
+              "videoPlayLabel": "Play Quality Assurance Video"
+            }
+          }
+        },
+        "Partners": {
+          "variants": {
+            "HealthcarePharmaceuticalsPartners2": {
+              "eyebrow": "OUR PARTNERS",
+              "titleDark": "Trusted Partners in",
+              "titleAccent": "Healthcare",
+              "subtitle": "We collaborate with leading healthcare organizations, research institutes, and distribution partners to deliver high-quality and accessible health solutions worldwide.",
+              "items": [
+                {
+                  "name": "Pfizer",
+                  "logo": "/healthcare/partner-pfizer-hp2.png",
+                  "alt": "Pfizer pharmaceutical partner logo"
+                },
+                {
+                  "name": "Novartis",
+                  "logo": "/healthcare/partner-novartis-hp2.png",
+                  "alt": "Novartis pharmaceutical partner logo"
+                },
+                {
+                  "name": "AbbVie",
+                  "logo": "/healthcare/partner-abbvie-hp2.png",
+                  "alt": "AbbVie pharmaceutical partner logo"
+                },
+                {
+                  "name": "GSK",
+                  "logo": "/healthcare/partner-gsk-hp2.png",
+                  "alt": "GSK pharmaceutical partner logo"
+                },
+                {
+                  "name": "Roche",
+                  "logo": "/healthcare/partner-roche-hp2.png",
+                  "alt": "Roche pharmaceutical partner logo"
+                },
+                {
+                  "name": "Biocon",
+                  "logo": "/healthcare/partner-biocon-hp2.png",
+                  "alt": "Biocon pharmaceutical partner logo"
+                },
+                {
+                  "name": "Cipla",
+                  "logo": "/healthcare/partner-cipla-hp2.png",
+                  "alt": "Cipla pharmaceutical partner logo"
+                },
+                {
+                  "name": "Sun Pharma",
+                  "logo": "/healthcare/partner-sun-hp2.png",
+                  "alt": "Sun Pharma pharmaceutical partner logo"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "HealthcarePharmaceuticalsTestimonials2": {
+              "eyebrow": "TESTIMONIALS",
+              "titleDark": "What Our Clients",
+              "titleAccent": "Are Saying",
+              "items": [
+                {
+                  "quote": "We have been working with this team for our clinical supply needs and have consistently received top-notch product quality, timely delivery, and professional support. Truly a reliable partner in the healthcare industry.",
+                  "author": "Dr. Rajesh Verma",
+                  "role": "Medical Director, CarePlus Hospital",
+                  "image": "/healthcare/testimonial-doctor-hp2.webp",
+                  "imageAlt": "Dr. Rajesh Verma, Medical Director"
+                },
+                {
+                  "quote": "Their GMP-certified manufacturing and regulatory support helped us scale our formulations seamlessly across multiple regions with complete confidence and reliable timelines.",
+                  "author": "Dr. Vikram Mehta",
+                  "role": "Head of Clinical Operations, MedLife",
+                  "image": "/healthcare/testimonial-doctor-hp2.webp",
+                  "imageAlt": "Dr. Vikram Mehta, Head of Clinical Operations"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "HealthcarePharmaceuticalsFaq2": {
+              "eyebrow": "FAQS",
+              "titleDark": "Frequently Asked",
+              "titleAccent": "Questions",
+              "subtitle": "Find quick answers to common questions about our healthcare products and services.",
+              "image": "/healthcare/faq-stethoscope-hp2.webp",
+              "imageAlt": "Medical stethoscope with medicine bottle and vials",
+              "items": [
+                {
+                  "question": "What healthcare products do you offer?",
+                  "answer": "We offer a wide range of pharmaceutical formulations, generic medicines, specialty therapeutics, and healthcare solutions designed for safety, efficacy, and global compliance."
+                },
+                {
+                  "question": "Are your products quality certified?",
+                  "answer": "Yes, all our manufacturing facilities and products adhere to strict GMP, ISO, and international regulatory quality standards with batch-by-batch testing."
+                },
+                {
+                  "question": "Do you provide bulk or institutional supply?",
+                  "answer": "Yes, we partner with hospitals, clinics, distributors, and healthcare institutions worldwide for reliable bulk and contract manufacturing supply."
+                },
+                {
+                  "question": "How do you ensure product safety and authenticity?",
+                  "answer": "Every batch undergoes rigorous microbiological, stability, and chemical quality assurance testing, backed by full traceability and regulatory documentation."
+                },
+                {
+                  "question": "Do you offer customized healthcare solutions?",
+                  "answer": "Yes, our R&D and contract manufacturing teams provide tailored formulation development, private labeling, and regulatory support to meet your exact requirements."
+                }
+              ]
+            }
+          }
+        },
+        "Locations": {
+          "variants": {
+            "HealthcarePharmaceuticalsLocations2": {
+              "eyebrow": "OUR LOCATIONS",
+              "titleDark": "Our Healthcare",
+              "titleAccent": "Network",
+              "subtitle": "A growing network of healthcare centers dedicated to better access and quality care across India.",
+              "cities": [
+                "Our Center in Delhi",
+                "Our Center in Pune",
+                "Our Center in Noida",
+                "Our Center in Indore",
+                "Our Center in Mumbai",
+                "Our Center in Ahmedabad",
+                "Our Center in Gurgaon",
+                "Our Center in Bhopal",
+                "Our Center in Bangalore",
+                "Our Center in Kolkata",
+                "Our Center in Ghaziabad",
+                "Our Center in Nagpur",
+                "Our Center in Chennai",
+                "Our Center in Jaipur",
+                "Our Center in Faridabad",
+                "Our Center in Surat",
+                "Our Center in Hyderabad",
+                "Our Center in Lucknow",
+                "Our Center in Chandigarh",
+                "Our Center in Vadodara"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "HealthcarePharmaceuticalsHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "HealthcarePharmaceuticalsAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "HealthcarePharmaceuticalsServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "HealthcarePharmaceuticalsWhyChooseUs2"
+        },
+        {
+          "key": "Partners",
+          "component": "HealthcarePharmaceuticalsPartners2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "HealthcarePharmaceuticalsTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "HealthcarePharmaceuticalsFaq2"
+        },
+        {
+          "key": "Locations",
+          "component": "HealthcarePharmaceuticalsLocations2"
+        }
+      ]
+    }
+  }
+}
