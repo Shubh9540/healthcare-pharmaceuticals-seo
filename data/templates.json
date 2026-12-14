@@ -173,6 +173,64 @@
             }
           }
         },
+        "Pricing": {
+          "variants": {
+            "HealthcarePharmaceuticalsPricing2": {
+              "eyebrow": "PRICING PLANS",
+              "titleDark": "Transparent Healthcare",
+              "titleAccent": "Packages",
+              "subtitle": "Flexible pharmaceutical manufacturing and clinical supply packages designed for clinics, hospitals, and global healthcare partners.",
+              "plans": [
+                {
+                  "name": "Essential Supply",
+                  "description": "Ideal for clinics, diagnostic centers, and regional pharmacies starting institutional orders.",
+                  "price": "$499",
+                  "period": "/ batch",
+                  "features": [
+                    "GMP-certified standard formulations",
+                    "Batch quality assurance certificate",
+                    "Temperature-safe regional delivery",
+                    "Dedicated order support"
+                  ],
+                  "ctaLabel": "Get Started",
+                  "ctaHref": "#hero",
+                  "featured": false
+                },
+                {
+                  "name": "Clinical Partner",
+                  "badge": "Most Popular",
+                  "description": "Tailored for multi-specialty hospitals and healthcare networks needing priority supply.",
+                  "price": "$1,299",
+                  "period": "/ batch",
+                  "features": [
+                    "Priority pharmaceutical manufacturing",
+                    "Full lab stability & QA documentation",
+                    "Custom packaging & private labeling",
+                    "Express cold-chain logistics"
+                  ],
+                  "ctaLabel": "Choose Clinical Partner",
+                  "ctaHref": "#hero",
+                  "featured": true
+                },
+                {
+                  "name": "Enterprise Global",
+                  "description": "End-to-end contract manufacturing and regulatory support for large-scale distributors.",
+                  "price": "$2,999",
+                  "period": "/ batch",
+                  "features": [
+                    "Dedicated R&D formulation team",
+                    "Global regulatory filing assistance",
+                    "Scalable high-volume production",
+                    "24/7 international supply tracking"
+                  ],
+                  "ctaLabel": "Request Custom Quote",
+                  "ctaHref": "#hero",
+                  "featured": false
+                }
+              ]
+            }
+          }
+        },
         "Partners": {
           "variants": {
             "HealthcarePharmaceuticalsPartners2": {
@@ -292,26 +350,86 @@
               "titleAccent": "Network",
               "subtitle": "A growing network of healthcare centers dedicated to better access and quality care across India.",
               "cities": [
-                "Our Center in Delhi",
-                "Our Center in Pune",
-                "Our Center in Noida",
-                "Our Center in Indore",
-                "Our Center in Mumbai",
-                "Our Center in Ahmedabad",
-                "Our Center in Gurgaon",
-                "Our Center in Bhopal",
-                "Our Center in Bangalore",
-                "Our Center in Kolkata",
-                "Our Center in Ghaziabad",
-                "Our Center in Nagpur",
-                "Our Center in Chennai",
-                "Our Center in Jaipur",
-                "Our Center in Faridabad",
-                "Our Center in Surat",
-                "Our Center in Hyderabad",
-                "Our Center in Lucknow",
-                "Our Center in Chandigarh",
-                "Our Center in Vadodara"
+                {
+                  "label": "Our Center in Delhi",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Pune",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Noida",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Indore",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Mumbai",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Ahmedabad",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Gurgaon",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Bhopal",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Bangalore",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Kolkata",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Ghaziabad",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Nagpur",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Chennai",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Jaipur",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Faridabad",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Surat",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Hyderabad",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Lucknow",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Chandigarh",
+                  "href": "#"
+                },
+                {
+                  "label": "Our Center in Vadodara",
+                  "href": "#"
+                }
               ]
             }
           }
@@ -337,6 +455,10 @@
         {
           "key": "WhyChooseUs",
           "component": "HealthcarePharmaceuticalsWhyChooseUs2"
+        },
+        {
+          "key": "Pricing",
+          "component": "HealthcarePharmaceuticalsPricing2"
         },
         {
           "key": "Partners",

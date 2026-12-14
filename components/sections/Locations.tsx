@@ -39,7 +39,7 @@ export function Locations({ data }: LocationsProps) {
           </p>
         </div>
 
-        {/* Full-Width 4-Column City Network Grid with Column & Row Dividers */}
+        {/* Full-Width 4-Column City Network Grid with Anchor Links */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-[var(--color-border)]">
           {columns.map((colCities, colIdx) => (
             <div
@@ -47,22 +47,23 @@ export function Locations({ data }: LocationsProps) {
               className="lg:px-6 first:lg:pl-0 last:lg:pr-0 divide-y divide-[var(--color-border)]/70"
             >
               {colCities.map((city, idx) => {
-                const words = city.split(' ');
+                const words = city.label.split(' ');
                 const cityName = words[words.length - 1] ?? '';
                 const prefix = words.slice(0, -1).join(' ');
                 return (
-                  <div
-                    key={`${city}-${idx}`}
-                    className="flex items-center gap-3 py-3 text-base sm:text-[17px]"
+                  <a
+                    key={`${city.label}-${idx}`}
+                    href={city.href}
+                    className="group flex items-center gap-3 py-3 text-base sm:text-[17px] transition-colors"
                   >
-                    <FaMapMarkerAlt className="h-4 w-4 shrink-0 text-[var(--color-primary)]" />
-                    <span className="text-[#334155] font-medium">
+                    <FaMapMarkerAlt className="h-4 w-4 shrink-0 text-[var(--color-primary)] transition-transform group-hover:scale-110" />
+                    <span className="text-[#334155] font-medium group-hover:text-[var(--color-primary)] transition-colors">
                       {prefix}{' '}
-                      <strong className="font-extrabold text-[var(--color-heading)]">
+                      <strong className="font-extrabold text-[var(--color-heading)] group-hover:text-[var(--color-primary)] transition-colors">
                         {cityName}
                       </strong>
                     </span>
-                  </div>
+                  </a>
                 );
               })}
             </div>

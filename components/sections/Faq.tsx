@@ -41,7 +41,7 @@ export function Faq({ data }: FaqProps) {
               </p>
             </div>
 
-            <div className="relative flex-1 min-h-[240px] w-full lg:w-[calc(100%+max(2rem,calc((100vw-1280px)/2+2rem)))] lg:ml-[calc(-1*max(2rem,calc((100vw-1280px)/2+2rem)))] overflow-hidden rounded-2xl lg:rounded-l-none lg:rounded-r-[38px] bg-[var(--color-bg-soft)] shadow-sm">
+            <div className="relative flex-1 min-h-[240px] w-full overflow-hidden rounded-2xl lg:rounded-r-[38px] bg-[var(--color-bg-soft)] shadow-sm">
               <Image
                 src={data.image}
                 alt={data.imageAlt}

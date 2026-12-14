@@ -133,12 +133,37 @@ export interface FaqData {
   items: FaqItem[];
 }
 
+export interface LocationItem {
+  label: string;
+  href: string;
+}
+
 export interface LocationsData {
   eyebrow: string;
   titleDark: string;
   titleAccent: string;
   subtitle: string;
-  cities: string[];
+  cities: LocationItem[];
+}
+
+export interface PricingPlan {
+  name: string;
+  badge?: string;
+  description: string;
+  price: string;
+  period: string;
+  features: string[];
+  ctaLabel: string;
+  ctaHref: string;
+  featured: boolean;
+}
+
+export interface PricingData {
+  eyebrow: string;
+  titleDark: string;
+  titleAccent: string;
+  subtitle: string;
+  plans: PricingPlan[];
 }
 
 export interface ThemeConfig {
@@ -165,6 +190,11 @@ export interface HealthcarePharmaceuticalsSections {
   WhyChooseUs: {
     variants: {
       HealthcarePharmaceuticalsWhyChooseUs2: WhyChooseUsData;
+    };
+  };
+  Pricing: {
+    variants: {
+      HealthcarePharmaceuticalsPricing2: PricingData;
     };
   };
   Partners: {

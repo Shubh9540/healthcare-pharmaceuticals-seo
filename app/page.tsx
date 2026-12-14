@@ -5,6 +5,7 @@ import { Hero } from '@/components/sections/Hero';
 import { AboutUs } from '@/components/sections/AboutUs';
 import { Services } from '@/components/sections/Services';
 import { WhyChooseUs } from '@/components/sections/WhyChooseUs';
+import { Pricing } from '@/components/sections/Pricing';
 import { Partners } from '@/components/sections/Partners';
 import { Testimonials } from '@/components/sections/Testimonials';
 import { Faq } from '@/components/sections/Faq';
@@ -27,6 +28,9 @@ export default function Home() {
       <WhyChooseUs
         data={sections.WhyChooseUs.variants.HealthcarePharmaceuticalsWhyChooseUs2}
       />
+    ),
+    Pricing: (
+      <Pricing data={sections.Pricing.variants.HealthcarePharmaceuticalsPricing2} />
     ),
     Partners: (
       <Partners data={sections.Partners.variants.HealthcarePharmaceuticalsPartners2} />
