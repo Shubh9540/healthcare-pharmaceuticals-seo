@@ -130,3 +130,4 @@ export function Pricing({ data }: PricingProps) {
     </section>
   );
 }
+
