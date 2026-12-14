@@ -57,7 +57,7 @@ export function Services({ data }: ServicesProps) {
             <span className="text-[var(--color-primary)]">{data.titleAccent}</span>
           </h2>
 
-          <p className="text-[17px] sm:text-[18px] lg:text-[20px] font-medium text-[#334155] leading-[1.6]">
+          <p className="text-[17px] sm:text-[18px] lg:text-[20px] font-medium text-[var(--color-text)] leading-[1.6]">
             {data.subtitle}
           </p>
         </div>
@@ -77,7 +77,7 @@ export function Services({ data }: ServicesProps) {
                   <h3 className="text-[15px] font-extrabold text-[var(--color-heading)] leading-snug">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-[#475569] leading-[1.45]">
+                  <p className="text-xs text-[var(--color-text)] leading-[1.45]">
                     {item.description}
                   </p>
                 </div>

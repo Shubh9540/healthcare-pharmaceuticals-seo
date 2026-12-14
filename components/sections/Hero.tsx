@@ -59,7 +59,7 @@ export function Hero({ data }: HeroProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 items-end gap-8 lg:gap-4">
           {/* Left Column: Badge, Large 3-Line Headline, Subtitle, Underline, Feature Dividers */}
           <div className="lg:col-span-5 pb-10 lg:pb-14 space-y-5 self-center">
-            <span className="inline-block rounded-full bg-[#d6eff7] px-4 py-1.5 text-xs font-semibold text-[var(--color-primary-dark)]">
+            <span className="inline-block rounded-full bg-[var(--color-primary-soft)] px-4 py-1.5 text-xs font-semibold text-[var(--color-primary-dark)]">
               {data.badge}
             </span>
 
@@ -78,7 +78,7 @@ export function Hero({ data }: HeroProps) {
               <div className="h-[3.5px] w-12 rounded-full bg-[var(--color-primary)]" />
             </div>
 
-            <div className="grid grid-cols-3 divide-x divide-[#cbd5e1] pt-3 max-w-md">
+            <div className="grid grid-cols-3 divide-x divide-[var(--color-border)] pt-3 max-w-md">
               {data.features.map((feat, idx) => {
                 const words = feat.label.split(' ');
                 const line1 = words[0] ?? '';
@@ -106,7 +106,7 @@ export function Hero({ data }: HeroProps) {
             <div className="relative w-[270px] sm:w-[310px] lg:w-[340px] h-[360px] sm:h-[420px] lg:h-[460px] flex items-end justify-center">
               <div
                 aria-hidden="true"
-                className="absolute inset-x-3 top-6 bottom-6 rounded-full border-[5px] border-[#7fd3e8]/60 bg-gradient-to-b from-white/75 to-[#e4f4fa]/40"
+                className="absolute inset-x-3 top-6 bottom-6 rounded-full border-[5px] border-[var(--color-accent)]/50 bg-gradient-to-b from-white/75 to-[var(--color-bg-soft)]/50"
               />
               <div className="relative z-10 w-full h-full overflow-hidden rounded-t-full">
                 <Image

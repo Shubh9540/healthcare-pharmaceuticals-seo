@@ -36,7 +36,7 @@ export function Faq({ data }: FaqProps) {
                 </span>
               </h2>
 
-              <p className="text-[17px] sm:text-[18px] lg:text-[19px] font-medium text-[#334155] leading-[1.6]">
+              <p className="text-[17px] sm:text-[18px] lg:text-[19px] font-medium text-[var(--color-text)] leading-[1.6]">
                 {data.subtitle}
               </p>
             </div>
@@ -82,7 +82,7 @@ export function Faq({ data }: FaqProps) {
                   </button>
 
                   {isOpen && (
-                    <div className="px-6 py-4 text-[15px] sm:text-base text-[#334155] leading-[1.65] bg-[#edf6fb]">
+                    <div className="px-6 py-4 text-[15px] sm:text-base text-[var(--color-text)] leading-[1.65] bg-[var(--color-bg-soft)]">
                       {item.answer}
                     </div>
                   )}

@@ -26,7 +26,7 @@ export function Pricing({ data }: PricingProps) {
             <span className="text-[var(--color-primary)]">{data.titleAccent}</span>
           </h2>
 
-          <p className="text-[17px] sm:text-[18px] lg:text-[20px] font-medium text-[#334155] leading-[1.6]">
+          <p className="text-[17px] sm:text-[18px] lg:text-[20px] font-medium text-[var(--color-text)] leading-[1.6]">
             {data.subtitle}
           </p>
         </div>
@@ -38,7 +38,7 @@ export function Pricing({ data }: PricingProps) {
               key={`${plan.name}-${idx}`}
               className={`relative flex flex-col justify-between rounded-3xl p-7 lg:p-8 transition-all ${
                 plan.featured
-                  ? 'bg-[var(--color-primary-dark)] text-white shadow-[0_20px_50px_rgba(12,36,72,0.18)] border-2 border-[var(--color-primary)]'
+                  ? 'bg-[var(--color-primary-dark)] text-white shadow-[0_20px_50px_var(--color-shadow)] border-2 border-[var(--color-primary)]'
                   : 'bg-[var(--color-card)] text-[var(--color-heading)] border border-[var(--color-border)] shadow-sm hover:shadow-md'
               }`}
             >
@@ -60,7 +60,7 @@ export function Pricing({ data }: PricingProps) {
 
                 <p
                   className={`text-sm leading-relaxed mb-6 ${
-                    plan.featured ? 'text-slate-200' : 'text-[#475569]'
+                    plan.featured ? 'text-slate-200' : 'text-[var(--color-text)]'
                   }`}
                 >
                   {plan.description}
@@ -96,13 +96,13 @@ export function Pricing({ data }: PricingProps) {
                       <FaCheckCircle
                         className={`h-4 w-4 mt-1 shrink-0 ${
                           plan.featured
-                            ? 'text-[#38bdf8]'
+                            ? 'text-[var(--color-accent)]'
                             : 'text-[var(--color-primary)]'
                         }`}
                       />
                       <span
                         className={
-                          plan.featured ? 'text-slate-100' : 'text-[#334155]'
+                          plan.featured ? 'text-slate-100' : 'text-[var(--color-text)]'
                         }
                       >
                         {feat}

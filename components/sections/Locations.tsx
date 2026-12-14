@@ -34,7 +34,7 @@ export function Locations({ data }: LocationsProps) {
             <span className="text-[var(--color-primary)]">{data.titleAccent}</span>
           </h2>
 
-          <p className="text-[17px] sm:text-[18px] lg:text-[20px] font-medium text-[#334155] leading-[1.6]">
+          <p className="text-[17px] sm:text-[18px] lg:text-[20px] font-medium text-[var(--color-text)] leading-[1.6]">
             {data.subtitle}
           </p>
         </div>
@@ -57,7 +57,7 @@ export function Locations({ data }: LocationsProps) {
                     className="group flex items-center gap-3 py-3 text-base sm:text-[17px] transition-colors"
                   >
                     <FaMapMarkerAlt className="h-4 w-4 shrink-0 text-[var(--color-primary)] transition-transform group-hover:scale-110" />
-                    <span className="text-[#334155] font-medium group-hover:text-[var(--color-primary)] transition-colors">
+                    <span className="text-[var(--color-text)] font-medium group-hover:text-[var(--color-primary)] transition-colors">
                       {prefix}{' '}
                       <strong className="font-extrabold text-[var(--color-heading)] group-hover:text-[var(--color-primary)] transition-colors">
                         {cityName}

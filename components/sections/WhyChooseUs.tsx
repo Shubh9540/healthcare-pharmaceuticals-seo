@@ -33,7 +33,7 @@ export function WhyChooseUs({ data }: WhyChooseUsProps) {
           {/* Left Column: Pill Badge, 2-Line Heading + Underline, Wide Team Photo */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-6">
             <div className="space-y-4">
-              <span className="inline-block rounded-full bg-[#c9f2f9] px-4 py-1.5 text-xs font-bold text-[var(--color-heading)]">
+              <span className="inline-block rounded-full bg-[var(--color-primary-soft)] px-4 py-1.5 text-xs font-bold text-[var(--color-heading)]">
                 {data.badge}
               </span>
 
@@ -80,7 +80,7 @@ export function WhyChooseUs({ data }: WhyChooseUsProps) {
                 {data.featureTitle}
               </h3>
               <div className="h-[3px] w-14 rounded-full bg-[var(--color-primary)]" />
-              <p className="text-[15px] sm:text-base text-[#334155] leading-[1.6]">
+              <p className="text-[15px] sm:text-base text-[var(--color-text)] leading-[1.6]">
                 {data.featureDescription}
               </p>
             </div>

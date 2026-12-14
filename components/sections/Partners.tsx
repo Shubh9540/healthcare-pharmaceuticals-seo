@@ -26,7 +26,7 @@ export function Partners({ data }: PartnersProps) {
             <span className="text-[var(--color-primary)]">{data.titleAccent}</span>
           </h2>
 
-          <p className="text-[17px] sm:text-[18px] lg:text-[20px] font-medium text-[#334155] leading-[1.6]">
+          <p className="text-[17px] sm:text-[18px] lg:text-[20px] font-medium text-[var(--color-text)] leading-[1.6]">
             {data.subtitle}
           </p>
         </div>

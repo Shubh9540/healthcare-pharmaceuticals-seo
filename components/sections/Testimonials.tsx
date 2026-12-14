@@ -38,11 +38,11 @@ export function Testimonials({ data }: TestimonialsProps) {
       className="w-full overflow-hidden bg-[var(--color-bg-main)] py-8 lg:py-14"
     >
       <div className="max-w-[1280px] mx-auto px-4 lg:px-8">
-        <div className="relative overflow-hidden rounded-3xl bg-[#eaf6fb] px-12 py-10 sm:px-20 sm:py-12 lg:px-24 lg:py-12 lg:min-h-[380px] flex items-center">
+        <div className="relative overflow-hidden rounded-3xl bg-[var(--color-bg-soft)] px-12 py-10 sm:px-20 sm:py-12 lg:px-24 lg:py-12 lg:min-h-[380px] flex items-center">
           {/* Subtle dotted backdrop texture */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-4 right-16 left-1/3 bg-[radial-gradient(#0097b21a_1.5px,transparent_1.5px)] [background-size:14px_14px] opacity-70"
+            className="pointer-events-none absolute inset-y-4 right-16 left-1/3 bg-[radial-gradient(var(--color-primary)_1.5px,transparent_1.5px)] [background-size:14px_14px] opacity-10"
           />
 
           {hasSlider && (
@@ -83,7 +83,7 @@ export function Testimonials({ data }: TestimonialsProps) {
                 </span>
               </h2>
 
-              <blockquote className="text-base sm:text-[17px] lg:text-[18px] font-medium text-[#1e293b] leading-[1.65] min-h-[115px]">
+              <blockquote className="text-base sm:text-[17px] lg:text-[18px] font-medium text-[var(--color-text)] leading-[1.65] min-h-[115px]">
                 <FaQuoteLeft className="inline-block h-4 w-4 text-[var(--color-primary)] mr-2 -mt-1" />
                 <span>{current.quote}</span>
                 <FaQuoteRight className="inline-block h-4 w-4 text-[var(--color-primary)] ml-2 -mt-1" />
@@ -95,7 +95,7 @@ export function Testimonials({ data }: TestimonialsProps) {
                   <p className="text-base sm:text-[17px] font-extrabold text-[var(--color-heading)]">
                     {current.author}
                   </p>
-                  <p className="text-sm text-[#475569]">{current.role}</p>
+                  <p className="text-sm text-[var(--color-text-muted)]">{current.role}</p>
                 </div>
               </div>
             </div>
@@ -105,11 +105,11 @@ export function Testimonials({ data }: TestimonialsProps) {
               <div className="relative h-60 w-60 sm:h-68 sm:w-68 lg:h-[290px] lg:w-[290px] flex items-center justify-center">
                 <div
                   aria-hidden="true"
-                  className="absolute -inset-1.5 rounded-full border-[4px] border-transparent border-t-[#06b6d4] border-r-[#06b6d4] rotate-12"
+                  className="absolute -inset-1.5 rounded-full border-[4px] border-transparent border-t-[var(--color-accent)] border-r-[var(--color-accent)] rotate-12"
                 />
                 <div
                   aria-hidden="true"
-                  className="absolute -inset-1.5 rounded-full border-[4px] border-transparent border-b-[#06b6d4]/70 border-l-[#06b6d4]/70 -rotate-12"
+                  className="absolute -inset-1.5 rounded-full border-[4px] border-transparent border-b-[var(--color-accent)]/70 border-l-[var(--color-accent)]/70 -rotate-12"
                 />
                 <div className="relative h-full w-full rounded-full border-[8px] border-white overflow-hidden bg-white shadow-xl">
                   <Image
